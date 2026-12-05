@@ -1,6 +1,5 @@
 # 🏥 Apollo Hospital Healthcare Analytics & AI Demand Forecasting
-
-[![Domain: Healthcare](https://img.shields.io/badge/Domain-Healthcare_Analytics-red?style=for-the-badge&logo=hospital)](https://github.com/sharvesh-analytics)
+ [![Domain:   Healthcare](https://img.shields.io/badge/Domain-Healthcare_Analytics-red?style=for-the-badge&logo=hospital)](https://github.com/sharvesh-analytics)
 [![Python](https://img.shields.io/badge/Python-ML_%26_Forecasting-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/sharvesh-analytics)
 [![Power BI](https://img.shields.io/badge/Power_BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://github.com/sharvesh-analytics)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
